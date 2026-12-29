@@ -1,0 +1,56 @@
+:root {
+  /* Color Palette — Heritage Navy, Warm Limestone & Champagne Gold */
+  --color-navy-950: #091729;
+  --color-navy-900: #0f2540;
+  --color-navy-800: #1a365d;
+  --color-navy-700: #274a7a;
+  --color-navy-100: #e8eef5;
+
+  --color-gold-600: #87611d;
+  --color-gold-500: #b58938;
+  --color-gold-400: #c89f51;
+  --color-gold-300: #dfc07a;
+  --color-gold-100: #f7f0df;
+
+  --color-surface-white: #ffffff;
+  --color-surface-ivory: #faf8f4;
+  --color-surface-stone: #f1ece3;
+  --color-border: #e2dbd0;
+  --color-border-strong: #cfc5b5;
+
+  --color-ink: #182230;
+  --color-ink-muted: #4b5666;
+  --color-ink-subtle: #5f6c7d;
+
+  --color-success-bg: #ecf6f0;
+  --color-success-ink: #14532d;
+  --color-success-border: #9ad0b0;
+  --color-error-ink: #991b1b;
+
+  /* Typography */
+  --font-serif: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI',
+    sans-serif;
+
+  /* Layout & Spacing */
+  --container-max: 1200px;
+  --container-pad: clamp(1.25rem, 4vw, 2.5rem);
+  --section-pad: clamp(4.25rem, 8vw, 6.75rem);
+  --header-height: 76px;
+
+  /* Shape & Elevation */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-pill: 999px;
+
+  --shadow-sm: 0 2px 8px rgba(15, 37, 64, 0.06);
+  --shadow-md: 0 12px 32px rgba(15, 37, 64, 0.09);
+  --shadow-lg: 0 24px 60px rgba(9, 23, 41, 0.16);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 180ms;
+  --duration-base: 280ms;
+  --duration-slow: 520ms;
+}
