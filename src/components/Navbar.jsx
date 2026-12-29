@@ -11,6 +11,9 @@ export default function Navbar() {
   useEffect(() => {
     const handleScroll = () => {
       setScrolled(window.scrollY > 24);
+      if (window.scrollY < 200) {
+        setActiveId('');
+      }
     };
     handleScroll();
     window.addEventListener('scroll', handleScroll, { passive: true });
