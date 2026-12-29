@@ -1,0 +1,122 @@
+.site-footer {
+  background-color: var(--color-navy-950);
+  color: rgba(255, 255, 255, 0.85);
+  padding-block: 4.5rem 2.25rem;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: minmax(240px, 1.8fr) repeat(3, minmax(140px, 1fr));
+  gap: clamp(2rem, 4vw, 3.5rem);
+  padding-block-end: 3rem;
+  border-block-end: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.footer-brand__desc {
+  margin-block-start: 1.1rem;
+  max-inline-size: 23rem;
+  font-size: 0.94rem;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.footer-address {
+  margin-block-start: 1.1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  font-style: normal;
+  font-size: 0.88rem;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.footer-address a {
+  color: var(--color-gold-300);
+  text-decoration: none;
+  width: fit-content;
+}
+
+.footer-address a:hover {
+  text-decoration: underline;
+}
+
+.footer-col__heading {
+  font-family: var(--font-sans);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-gold-300);
+  margin-block-end: 1.1rem;
+}
+
+.footer-col__list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.footer-col__link {
+  font-size: 0.93rem;
+  color: rgba(255, 255, 255, 0.8);
+  text-decoration: none;
+  transition: color var(--duration-fast) ease;
+}
+
+.footer-col__link:hover {
+  color: var(--color-surface-white);
+  text-decoration: underline;
+}
+
+.footer-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-block-start: 1.75rem;
+}
+
+.footer-copy {
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.68);
+}
+
+.footer-socials {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.footer-social-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  inline-size: 38px;
+  block-size: 38px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  color: rgba(255, 255, 255, 0.88);
+  text-decoration: none;
+  transition:
+    border-color var(--duration-fast) ease,
+    background-color var(--duration-fast) ease,
+    color var(--duration-fast) ease;
+}
+
+.footer-social-link:hover {
+  background-color: var(--color-gold-400);
+  border-color: var(--color-gold-400);
+  color: var(--color-navy-950);
+}
+
+@media (max-width: 860px) {
+  .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 520px) {
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+}
